@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signature — Brunetti</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="site-backdrop" id="site-backdrop" aria-hidden="true"></div>
+
+    <div
+      class="nl-modal"
+      id="newsletter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="nl-title"
+    >
+      <div class="nl-panel">
+        <button type="button" class="nl-close" id="newsletter-close" aria-label="Close">×</button>
+        <h2 id="nl-title" class="nl-title">Join the list</h2>
+        <p class="nl-text">New drops and restocks — short and rare.</p>
+        <form id="newsletter-form" class="nl-form" novalidate>
+          <label class="sr-only" for="newsletter-email">Email</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            class="nl-input"
+            placeholder="Email"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="btn btn--dark">Subscribe</button>
+        </form>
+        <p class="nl-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <aside class="cart" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart__top">
+        <h2 id="cart-title" class="cart__title">Cart</h2>
+        <button type="button" class="cart__close" id="cart-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart__body" id="cart-body"></div>
+      <div class="cart__foot" id="cart-footer" hidden>
+        <div class="cart__row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0</span>
+        </div>
+        <button type="button" class="btn btn--dark btn--block" id="checkout-btn">Check out</button>
+      </div>
+    </aside>
+
+    <header class="header">
+      <a href="index.html" class="brand">Brunetti</a>
+      <button type="button" class="cart-btn" id="cart-open" aria-label="Open shopping cart">
+        Cart <span class="cart-btn__badge" id="cart-count" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="product-page">
+      <a href="index.html" class="back">← Back</a>
+
+      <img
+        class="product-hero"
+        src="assets/product.png"
+        alt="Brunetti Signature candle — bergamot, musk, oud"
+        width="1200"
+        height="800"
+        loading="eager"
+      />
+
+      <h1 class="product-page__title">Signature</h1>
+      <p class="product-page__price">$42</p>
+      <p class="product-page__line">Organic wax · cotton wick</p>
+
+      <h2 class="product-page__label">Scent profile</h2>
+      <dl class="scent">
+        <dt>Top</dt>
+        <dd>Bergamot</dd>
+        <dt>Heart</dt>
+        <dd>Musk</dd>
+        <dt>Base</dt>
+        <dd>Oud</dd>
+      </dl>
+
+      <section class="product-story" aria-labelledby="product-story-heading">
+        <h2 id="product-story-heading" class="product-story__heading">Why this scent</h2>
+        <p>
+          When I think of home in its truest form, I think of my grandmother’s house — a
+          nineteenth-century building that had already lived a long life before I ever stepped
+          inside. The floors spoke underfoot, the walls held a cool, patient hush, and every room
+          seemed to remember someone else’s footsteps.
+        </p>
+        <p>
+          As a child I would slip into the pantry the way you enter a secret. Glass jars lined the
+          shelves like quiet planets: sugar and tea, dried herbs, flour soft as weathered paper,
+          things I could not name but wanted to breathe in anyway. Each lid lifted was a small
+          ceremony — sharp, sweet, dusty, bright — all of it mixing in the still air until the pantry
+          felt less like a cupboard and more like a map of the world, written only in smell.
+        </p>
+        <p>
+          Beyond that door, the house carried its own language: aged wood in the stairwell, resin
+          and time; somewhere not far off, the thin ribbon of incense from Sunday or a drawer pulled
+          open too quickly; and always, when the sun found the sheer curtains, the light came
+          through pale and gold, slow enough to watch, turning dust into something almost holy. I
+          stood in those beams without words. I only knew I wanted to keep them.
+        </p>
+        <p>
+          This candle is my attempt to hold that place still. Bergamot is the flash of citrus when
+          afternoon leans through lace — clean, hopeful, a child’s sharp attention. Musk is the
+          warmth of worn wood, skin-close linen, the house exhaling after a long day. Oud is the
+          depth underneath: smoke and story, the incense that clung to the air long after the room
+          emptied. Together they are not a copy of her pantry or her halls, but a promise — that the
+          rooms we loved can travel with us, if we are brave enough to bottle them.
+        </p>
+      </section>
+
+      <button type="button" class="btn btn--dark btn--block product-add" id="add-to-bag">
+        Add to cart
+      </button>
+    </main>
+
+    <footer class="footer">
+      <p>© Brunetti</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

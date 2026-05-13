@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brunetti — one candle</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="site-backdrop" id="site-backdrop" aria-hidden="true"></div>
+
+    <div
+      class="nl-modal"
+      id="newsletter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="nl-title"
+    >
+      <div class="nl-panel">
+        <button type="button" class="nl-close" id="newsletter-close" aria-label="Close">×</button>
+        <h2 id="nl-title" class="nl-title">Join the list</h2>
+        <p class="nl-text">New drops and restocks — short and rare.</p>
+        <form id="newsletter-form" class="nl-form" novalidate>
+          <label class="sr-only" for="newsletter-email">Email</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            class="nl-input"
+            placeholder="Email"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="btn btn--dark">Subscribe</button>
+        </form>
+        <p class="nl-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <aside class="cart" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart__top">
+        <h2 id="cart-title" class="cart__title">Cart</h2>
+        <button type="button" class="cart__close" id="cart-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart__body" id="cart-body"></div>
+      <div class="cart__foot" id="cart-footer" hidden>
+        <div class="cart__row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0</span>
+        </div>
+        <button type="button" class="btn btn--dark btn--block" id="checkout-btn">Check out</button>
+      </div>
+    </aside>
+
+    <header class="header">
+      <a href="index.html" class="brand">Brunetti</a>
+      <button type="button" class="cart-btn" id="cart-open" aria-label="Open shopping cart">
+        Cart <span class="cart-btn__badge" id="cart-count" hidden>0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="home">
+        <p class="home__eyebrow">Brunetti</p>
+        <h1 class="home__title">One candle.</h1>
+        <p class="home__lede">Organic wax, cotton wick — bergamot, musk, and oud in one quiet flame.</p>
+        <a href="product.html" class="product-card">
+          <img
+            class="product-card__img"
+            src="assets/product.png"
+            alt="Brunetti candle — bergamot, musk, oud"
+            width="1200"
+            height="800"
+            loading="lazy"
+          />
+          <div class="product-card__info">
+            <span class="product-card__name">Signature</span>
+            <span class="product-card__meta">$42 · view</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="story" id="story">
+        <h2 class="story__heading">Our story</h2>
+        <p>
+          I wanted a candle I could actually live with — nothing harsh, nothing I couldn’t
+          pronounce. So I started with organic materials and kept the formula simple and
+          non-toxic.
+        </p>
+        <p>
+          The scents come from my day to day and the memories stuck to them: mornings in the
+          kitchen, walks home, people and rooms I don’t want to forget. One candle at a time, that’s
+          the whole idea.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© Brunetti</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
